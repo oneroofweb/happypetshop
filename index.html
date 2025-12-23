@@ -1,0 +1,1217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Happy Pet Shop - Your trusted destination for healthy puppies, kittens, birds, and pet supplies in UP, Uttarakhand, and Delhi. Safe delivery, pure breeds, and premium care.">
+    <meta name="keywords"
+        content="Happy Pet Shop, Buy Dog UP, Puppy for sale Delhi, Kitten price Uttarakhand, Pet Shop near me, Dog Breeder, Pet Food Delivery, Happy Pet Shop Contact Number, Pet Accessories, Healthy Pets">
+    <meta name="author" content="Happy Pet Shop">
+    <meta name="theme-color" content="#28a745">
+    <title>Happy Pet Shop | Premium Pet Store & Delivery in UP, UK, Delhi</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://images.unsplash.com">
+
+    <link rel="preload" as="image"
+        href="https://images.unsplash.com/photo-1450778869180-41d0601e046e?q=80&w=1920&auto=format&fit=crop">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #28a745;
+            /* Natural Green */
+            --primary-dark: #1e7e34;
+            --secondary: #fd7e14;
+            /* Warm Orange */
+            --text-dark: #333333;
+            --text-light: #ffffff;
+            --text-muted: #6c757d;
+            --bg-light: #f8f9fa;
+            --font-main: 'Poppins', sans-serif;
+        }
+
+        body {
+            font-family: var(--font-main);
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+
+        /* --- Typography & Utilities --- */
+        h1,
+        h2,
+        h3,
+        h4,
+        h5,
+        h6 {
+            font-weight: 700;
+        }
+
+        .section-padding {
+            padding: 80px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-header h2 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            font-size: 1.1rem;
+        }
+
+        .text-primary-custom {
+            color: var(--primary);
+        }
+
+        .bg-light-custom {
+            background-color: var(--bg-light);
+        }
+
+        /* --- Animations --- */
+        .reveal-section {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease-out;
+        }
+
+        .reveal-section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        @keyframes radiation {
+            0% {
+                box-shadow: 0 0 0 0 rgba(40, 167, 69, 0.7);
+            }
+
+            70% {
+                box-shadow: 0 0 0 15px rgba(40, 167, 69, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(40, 167, 69, 0);
+            }
+        }
+
+        /* --- Navbar --- */
+        .navbar {
+            background: var(--text-light);
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+            padding: 15px 0;
+        }
+
+        .navbar-brand {
+            font-weight: 700;
+            color: var(--primary) !important;
+            font-size: clamp(1.5rem, 3vw, 1.8rem);
+        }
+
+        .nav-link {
+            color: var(--text-dark);
+            font-weight: 500;
+            margin: 0 10px;
+            transition: 0.3s;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--secondary);
+        }
+
+        /* --- Hero Section --- */
+        .hero-section {
+            height: 60vh;
+            min-height: 500px;
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.6)), url('https://images.unsplash.com/photo-1450778869180-41d0601e046e?q=80&w=1920&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--text-light);
+            margin-top: 76px;
+        }
+
+        .hero-title {
+            font-size: clamp(2.2rem, 5vw, 4rem);
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+        }
+
+        .hero-btn {
+            padding: 12px 35px;
+            border-radius: 50px;
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-block;
+            margin: 10px;
+            transition: all 0.3s;
+        }
+
+        .btn-call {
+            background-color: var(--primary);
+            color: white;
+            border: 2px solid var(--primary);
+        }
+
+        .btn-call:hover {
+            background-color: transparent;
+            color: var(--primary);
+            border-color: var(--primary);
+            background: white;
+            /* Visibility fix */
+        }
+
+        .btn-wa {
+            background-color: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn-wa:hover {
+            background-color: white;
+            color: var(--text-dark);
+        }
+
+        /* --- Info Section --- */
+        .info-icon {
+            font-size: 1.5rem;
+            color: var(--secondary);
+            margin-right: 10px;
+        }
+
+        /* --- Cards (Services/Gallery/Video/Attractions) --- */
+        /* Responsive Grid Logic applied via Bootstrap Classes in HTML */
+        .custom-card {
+            border: none;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+            height: 100%;
+            background: white;
+            overflow: hidden;
+        }
+
+        .custom-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .card-img-top {
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .card-body {
+            padding: 20px;
+        }
+
+        .card-title {
+            font-weight: 600;
+            color: var(--text-dark);
+        }
+
+        .price-badge {
+            display: inline-block;
+            background: rgba(40, 167, 69, 0.1);
+            color: var(--primary);
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        .btn-book {
+            background: linear-gradient(90deg, var(--primary), #34ce57);
+            border: none;
+            color: white;
+            width: 100%;
+            padding: 10px;
+            font-weight: 600;
+            border-radius: 0 0 15px 15px;
+            /* Rounded bottom */
+        }
+
+        .btn-book:hover {
+            opacity: 0.9;
+        }
+
+        /* --- Amenities / Location Cards --- */
+        .feature-card {
+            text-align: center;
+            padding: 30px 20px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            height: 100%;
+            border-bottom: 4px solid transparent;
+            transition: 0.3s;
+        }
+
+        .feature-card:hover {
+            border-bottom-color: var(--secondary);
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            width: 70px;
+            height: 70px;
+            background: rgba(253, 126, 20, 0.1);
+            color: var(--secondary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin: 0 auto 20px;
+        }
+
+        /* --- Gallery & Video --- */
+        .gallery-img,
+        .video-thumb {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 15px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .gallery-img:hover,
+        .video-thumb:hover {
+            opacity: 0.8;
+        }
+
+        .video-wrapper {
+            position: relative;
+        }
+
+        .play-btn {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 3rem;
+            color: white;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+            pointer-events: none;
+        }
+
+        /* --- Testimonials --- */
+        .testimonial-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            margin: 15px;
+            text-align: center;
+            border-top: 4px solid var(--primary);
+        }
+
+        .user-img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            border: 2px solid var(--secondary);
+        }
+
+        /* --- FAQ --- */
+        .accordion-button:not(.collapsed) {
+            background-color: rgba(40, 167, 69, 0.1);
+            color: var(--primary);
+            box-shadow: none;
+        }
+
+        .accordion-button:focus {
+            box-shadow: none;
+            border-color: var(--primary);
+        }
+
+/* ---- Contact Section ---- */
+/* --- Modern Contact Section --- */
+.contact-box {
+    background: var(--white);
+    padding: 35px 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    height: 100%;
+    text-align: center;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #f0f0f0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none; /* For clickable cards */
+}
+
+/* Gradient Bottom Line */
+.contact-box::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 4px;
+    background: linear-gradient(90deg, var(--primary), var(--secondary));
+    transition: width 0.4s ease;
+}
+
+.contact-box:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(76, 175, 80, 0.15);
+    border-color: transparent;
+}
+
+.contact-box:hover::after {
+    width: 100%;
+}
+
+/* Icon Styling */
+.contact-icon {
+    width: 70px;
+    height: 70px;
+    background: rgba(76, 175, 80, 0.1); /* Soft Green Background */
+    color: var(--primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.contact-box:hover .contact-icon {
+    background: var(--primary);
+    color: white;
+    transform: rotateY(180deg); /* 3D Flip Effect */
+}
+
+/* Text Styling */
+.contact-label {
+    font-size: 0.9rem;
+    color: var(--text-light);
+    font-weight: 500;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.contact-info {
+    font-weight: 700;
+    color: var(--text-dark);
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+/* Specific color for clickable links */
+a.contact-box .contact-info {
+    color: var(--text-dark);
+    transition: 0.3s;
+}
+a.contact-box:hover .contact-info {
+    color: var(--primary);
+}
+
+        /* --- Footer --- */
+        footer {
+            background: var(--bg-light);
+            padding: 30px 0;
+            text-align: center;
+            border-top: 1px solid #e9ecef;
+        }
+
+        /* --- Floating Buttons --- */
+        .float-btn {
+            position: fixed;
+            bottom: 25px;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            z-index: 1000;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s;
+            text-decoration: none;
+        }
+
+        .float-btn:hover {
+            transform: scale(1.1);
+            color: white;
+        }
+
+        .float-wa {
+            right: 25px;
+            background: #25d366;
+        }
+
+        .float-call {
+            left: 25px;
+            background: var(--primary);
+            animation: radiation 2s infinite;
+            display: none;
+        }
+
+        /* Media Queries */
+        @media (max-width: 576px) {
+            .hero-btns {
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .hero-btn {
+                margin: 5px 0;
+                width: 100%;
+                text-align: center;
+            }
+
+            .float-call {
+                display: flex;
+            }
+        }
+    </style>
+</head>
+
+<body data-bs-spy="scroll" data-bs-target="#navbar" data-bs-offset="100">
+
+    <nav id="navbar" class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Happy Pet Shop</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasNavbar">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title fw-bold text-success">Menu</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#info">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#services">Pets & Products</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#location">Locations</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <h1 class="hero-title">Find Your Perfect Furry Companion</h1>
+                    <p class="lead mb-4 text-white">Trusted Pet Shop in UP, Uttarakhand & Delhi. Healthy Pets, Quality
+                        Food & Accessories.</p>
+                    <div class="hero-btns">
+                        <a href="tel:+918273325110" class="hero-btn btn-call"><i class="fas fa-phone-alt me-2"></i>Call
+                            Now</a>
+                        <a href="https://wa.me/918273325110" class="hero-btn btn-wa"><i
+                                class="fab fa-whatsapp me-2"></i>WhatsApp</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="info" class="section-padding reveal-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="https://images.unsplash.com/photo-1583337130417-3346a1be7dee?q=80&w=800&auto=format&fit=crop"
+                        class="img-fluid rounded-4 shadow" alt="Pet Shop Interior" loading="lazy">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="section-title text-start" style="text-align: left;">Welcome to Happy Pet Shop</h2>
+                    <p class="text-muted mb-4">Located conveniently for customers across <strong>Uttar Pradesh,
+                            Uttarakhand, and Delhi</strong>, Happy Pet Shop is more than just a store; it's a haven for
+                        pet lovers. We ensure every pet is healthy, vaccinated, and ready for a loving home.</p>
+
+                    <div class="row g-3 mb-4">
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center">
+                                <i class="fas fa-paw info-icon"></i>
+                                <span><strong>Pet Types:</strong> Dogs, Cats, Birds, Fish</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center">
+                                <i class="fas fa-clinic-medical info-icon"></i>
+                                <span><strong>Hygiene:</strong> Vet-Checked & Vaccinated</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center">
+                                <i class="fas fa-truck info-icon"></i>
+                                <span><strong>Delivery:</strong> Safe Home Delivery Available</span>
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="d-flex align-items-center">
+                                <i class="fas fa-bone info-icon"></i>
+                                <span><strong>Supplies:</strong> Premium Food & Toys</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-3 bg-light-custom rounded border-start border-success border-4">
+                        <p class="mb-0 fst-italic">"Experience the joy of bringing home a healthy, happy pet. Visit us
+                            or video call to see available pets today!"</p>
+                    </div>
+                    <a href="https://wa.me/918273325110" class="btn btn-call mt-4 px-4 text-white">Enquire Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="section-padding bg-light-custom reveal-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Pets & Services</h2>
+                <p>Explore our wide range of adorable pets and premium accessories</p>
+            </div>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                <div class="col">
+                    <div class="custom-card">
+                        <img src="https://images.unsplash.com/photo-1589941013453-ec89f33b5e95?q=80&w=500&auto=format&fit=crop"
+                            class="card-img-top" alt="Labrador Puppy" loading="lazy">
+                        <div class="card-body">
+                            <h5 class="card-title">Labrador Retriever</h5>
+                            <span class="price-badge">Most Popular</span>
+                            <p class="card-text small text-muted">Friendly, active, and outgoing. Perfect family
+                                companion.</p>
+                        </div>
+                        <button class="btn-book" onclick="window.location.href='https://wa.me/918273325110'">Enquire
+                            Price</button>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="custom-card">
+                        <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?q=80&w=500&auto=format&fit=crop"
+                            class="card-img-top" alt="Golden Retriever" loading="lazy">
+                        <div class="card-body">
+                            <h5 class="card-title">Golden Retriever</h5>
+                            <span class="price-badge">Friendly</span>
+                            <p class="card-text small text-muted">Intelligent, devoted, and kind. Great with kids.</p>
+                        </div>
+                        <button class="btn-book" onclick="window.location.href='https://wa.me/918273325110'">Enquire
+                            Price</button>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="custom-card">
+                        <img src="https://images.unsplash.com/photo-1589941013453-ec89f33b5e95?q=80&w=500&auto=format&fit=crop"
+                            class="card-img-top" alt="German Shepherd" loading="lazy">
+                        <div class="card-body">
+                            <h5 class="card-title">German Shepherd</h5>
+                            <span class="price-badge">Guard Dog</span>
+                            <p class="card-text small text-muted">Courageous and smart. Excellent for security and
+                                loyalty.</p>
+                        </div>
+                        <button class="btn-book" onclick="window.location.href='https://wa.me/918273325110'">Enquire
+                            Price</button>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="custom-card">
+                        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?q=80&w=500&auto=format&fit=crop"
+                            class="card-img-top" alt="Persian Cat" loading="lazy">
+                        <div class="card-body">
+                            <h5 class="card-title">Persian Kittens</h5>
+                            <span class="price-badge">Exotic</span>
+                            <p class="card-text small text-muted">Fluffy, gentle, and quiet indoor pets.</p>
+                        </div>
+                        <button class="btn-book" onclick="window.location.href='https://wa.me/918273325110'">Enquire
+                            Price</button>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="custom-card">
+                        <img src="https://images.unsplash.com/photo-1552053831-71594a27632d?q=80&w=500&auto=format&fit=crop"
+                            class="card-img-top" alt="Shih Tzu" loading="lazy">
+                        <div class="card-body">
+                            <h5 class="card-title">Shih Tzu</h5>
+                            <span class="price-badge">Toy Breed</span>
+                            <p class="card-text small text-muted">Affectionate, playful, and hypoallergenic.</p>
+                        </div>
+                        <button class="btn-book" onclick="window.location.href='https://wa.me/918273325110'">Enquire
+                            Price</button>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="custom-card">
+                        <img src="https://images.unsplash.com/photo-1608096299210-db7e38487075?q=80&w=500&auto=format&fit=crop"
+                            class="card-img-top" alt="Husky" loading="lazy">
+                        <div class="card-body">
+                            <h5 class="card-title">Siberian Husky</h5>
+                            <span class="price-badge">Active</span>
+                            <p class="card-text small text-muted">Beautiful thick coat, energetic and friendly.</p>
+                        </div>
+                        <button class="btn-book" onclick="window.location.href='https://wa.me/918273325110'">Enquire
+                            Price</button>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="custom-card">
+                        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=500&auto=format&fit=crop"
+                            class="card-img-top" alt="Pet Food" loading="lazy">
+                        <div class="card-body">
+                            <h5 class="card-title">Premium Pet Food</h5>
+                            <span class="price-badge">Royal Canin / Drools</span>
+                            <p class="card-text small text-muted">Nutritious food for all growth stages.</p>
+                        </div>
+                        <button class="btn-book" onclick="window.location.href='https://wa.me/918273325110'">Order
+                            Now</button>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="custom-card">
+                        <img src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?q=80&w=500&auto=format&fit=crop"
+                            class="card-img-top" alt="Pet Toys" loading="lazy">
+                        <div class="card-body">
+                            <h5 class="card-title">Pet Toys</h5>
+                            <span class="price-badge">Accessories</span>
+                            <p class="card-text small text-muted">Chew toys, balls, and scratching posts.</p>
+                        </div>
+                        <button class="btn-book" onclick="window.location.href='https://wa.me/918273325110'">Order
+                            Now</button>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="custom-card">
+                        <img src="https://images.unsplash.com/photo-1535591273668-578e31182c4f?q=80&w=500&auto=format&fit=crop"
+                            class="card-img-top" alt="Fish" loading="lazy">
+                        <div class="card-body">
+                            <h5 class="card-title">Aquarium Fish</h5>
+                            <span class="price-badge">Ornamental</span>
+                            <p class="card-text small text-muted">Goldfish, Guppies, and Aquarium sets.</p>
+                        </div>
+                        <button class="btn-book" onclick="window.location.href='https://wa.me/918273325110'">Visit
+                            Store</button>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="custom-card">
+                        <img src="https://images.unsplash.com/photo-1452570053594-1b985d6ea890?q=80&w=500&auto=format&fit=crop"
+                            class="card-img-top" alt="Birds" loading="lazy">
+                        <div class="card-body">
+                            <h5 class="card-title">Exotic Birds</h5>
+                            <span class="price-badge">Budgies / Parrots</span>
+                            <p class="card-text small text-muted">Healthy birds, cages, and bird food.</p>
+                        </div>
+                        <button class="btn-book" onclick="window.location.href='https://wa.me/918273325110'">Enquire
+                            Price</button>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="custom-card">
+                        <img src="https://images.unsplash.com/photo-1589941013453-ec89f33b5e95?q=80&w=500&auto=format&fit=crop"
+                            class="card-img-top" alt="Grooming" loading="lazy">
+                        <div class="card-body">
+                            <h5 class="card-title">Pet Grooming</h5>
+                            <span class="price-badge">Services</span>
+                            <p class="card-text small text-muted">Shampoos, brushes, and hygiene kits.</p>
+                        </div>
+                        <button class="btn-book" onclick="window.location.href='https://wa.me/918273325110'">Order
+                            Now</button>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="custom-card">
+                        <img src="https://images.unsplash.com/photo-1599443015574-be5fe8a05783?q=80&w=500&auto=format&fit=crop"
+                            class="card-img-top" alt="Vet" loading="lazy">
+                        <div class="card-body">
+                            <h5 class="card-title">Vet Consultation</h5>
+                            <span class="price-badge">Health</span>
+                            <p class="card-text small text-muted">Connect with expert vets for your pet.</p>
+                        </div>
+                        <button class="btn-book" onclick="window.location.href='https://wa.me/918273325110'">Book
+                            Appointment</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="amenities" class="section-padding reveal-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose Happy Pet Shop?</h2>
+                <p>We treat your pets like family</p>
+            </div>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                <div class="col">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-heartbeat"></i></div>
+                        <h5>Healthy Pets</h5>
+                        <p class="text-muted small">Every pet undergoes a strict health checkup before sale.</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-truck-fast"></i></div>
+                        <h5>Express Delivery</h5>
+                        <p class="text-muted small">Safe transport to UP, Uttarakhand & Delhi doorsteps.</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-certificate"></i></div>
+                        <h5>Pure Breeds</h5>
+                        <p class="text-muted small">100% genuine lineage guarantee for all puppies.</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-syringe"></i></div>
+                        <h5>Vaccination Support</h5>
+                        <p class="text-muted small">Complete vaccination records and future guidance.</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                        <h5>24/7 Support</h5>
+                        <p class="text-muted small">Lifetime after-sale support for diet and training.</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-tags"></i></div>
+                        <h5>Best Prices</h5>
+                        <p class="text-muted small">Affordable rates for pets and accessories.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="location" class="section-padding bg-light-custom reveal-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Service Locations</h2>
+                <p>We deliver happiness to your city</p>
+            </div>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                <div class="col">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <h5>Uttar Pradesh</h5>
+                        <p class="text-muted small">Lucknow, Kanpur, Varanasi, Agra, Meerut, etc.</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-mountain"></i></div>
+                        <h5>Uttarakhand</h5>
+                        <p class="text-muted small">Dehradun, Haridwar, Nainital, Rishikesh, etc.</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-city"></i></div>
+                        <h5>Delhi NCR</h5>
+                        <p class="text-muted small">New Delhi, Noida, Gurugram, Ghaziabad, Faridabad.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-5 text-center">
+                <h5 class="mb-4">Connectivity & Reach</h5>
+                <div class="d-flex justify-content-center flex-wrap gap-3">
+                    <span class="badge bg-white text-dark border p-3"><i class="fas fa-train text-success me-2"></i>
+                        Near Railway Stn: 5KM</span>
+                    <span class="badge bg-white text-dark border p-3"><i class="fas fa-bus text-success me-2"></i> Near
+                        Bus Stand: 3KM</span>
+                    <span class="badge bg-white text-dark border p-3"><i class="fas fa-plane text-success me-2"></i>
+                        Near Airport: 25KM</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding reveal-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nearby Pet Friendly Spots</h2>
+                <p>Places to visit with your new furry friend</p>
+            </div>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                <div class="col">
+                    <ul class="list-group shadow-sm">
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            City Park
+                            <span class="badge bg-success rounded-pill">2 km</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            Riverfront Walk
+                            <span class="badge bg-success rounded-pill">5 km</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col">
+                    <ul class="list-group shadow-sm">
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            Pet Cafe
+                            <span class="badge bg-success rounded-pill">3 km</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            Vet Clinic Hub
+                            <span class="badge bg-success rounded-pill">1 km</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col">
+                    <ul class="list-group shadow-sm">
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            Dog Training Center
+                            <span class="badge bg-success rounded-pill">4 km</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between align-items-center">
+                            Grooming Salon
+                            <span class="badge bg-success rounded-pill">1.5 km</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="section-padding bg-light-custom reveal-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Our Gallery</h2>
+                <p>Moments of joy from our shop</p>
+            </div>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                <div class="col"><img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?q=80&w=500"
+                        class="gallery-img" alt="Dog" onclick="openLightbox(this)"></div>
+                <div class="col"><img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?q=80&w=500"
+                        class="gallery-img" alt="Cat" onclick="openLightbox(this)"></div>
+                <div class="col"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=500"
+                        class="gallery-img" alt="Shop" onclick="openLightbox(this)"></div>
+                <div class="col"><img src="https://images.unsplash.com/photo-1589941013453-ec89f33b5e95?q=80&w=500&auto=format&fit=crop"
+                        class="gallery-img" alt="Aisle" onclick="openLightbox(this)"></div>
+                <div class="col"><img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?q=80&w=500"
+                        class="gallery-img" alt="Supplies" onclick="openLightbox(this)"></div>
+                <div class="col"><img src="https://images.unsplash.com/photo-1599148400620-8e1ff0bf28d8?q=80&w=500"
+                        class="gallery-img" alt="Happy Dog" onclick="openLightbox(this)"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="video" class="section-padding reveal-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Video Tour</h2>
+                <p>Watch our happy pets in action</p>
+            </div>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                <div class="col">
+                    <div class="video-wrapper" onclick="openLightbox(this)">
+                        <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?q=80&w=500"
+                            class="video-thumb" alt="Video 1">
+                        <i class="fas fa-play-circle play-btn"></i>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="video-wrapper" onclick="openLightbox(this)">
+                        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?q=80&w=500"
+                            class="video-thumb" alt="Video 2">
+                        <i class="fas fa-play-circle play-btn"></i>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="video-wrapper" onclick="openLightbox(this)">
+                        <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?q=80&w=500"
+                            class="video-thumb" alt="Video 3">
+                        <i class="fas fa-play-circle play-btn"></i>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="video-wrapper" onclick="openLightbox(this)">
+                        <img src="https://images.unsplash.com/photo-1510771463146-e89e6e86560e?q=80&w=500"
+                            class="video-thumb" alt="Video 4">
+                        <i class="fas fa-play-circle play-btn"></i>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="video-wrapper" onclick="openLightbox(this)">
+                        <img src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?q=80&w=500"
+                            class="video-thumb" alt="Video 5">
+                        <i class="fas fa-play-circle play-btn"></i>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="video-wrapper" onclick="openLightbox(this)">
+                        <img src="https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?q=80&w=500"
+                            class="video-thumb" alt="Video 6">
+                        <i class="fas fa-play-circle play-btn"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-light-custom reveal-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Customer Reviews</h2>
+                <p>Happy Families, Happy Pets</p>
+            </div>
+
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-4 col-md-6 mb-3">
+                                <div class="testimonial-card">
+                                    <img src="https://randomuser.me/api/portraits/men/1.jpg" class="user-img"
+                                        alt="Customer" loading="lazy">
+                                    <h5>Rahul Verma</h5>
+                                    <p class="text-warning mb-2"><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i><i class="fas fa-star"></i></p>
+                                    <p class="small text-muted">"Best pet shop! Bought a healthy Golden Retriever. Great
+                                        service."</p>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-6 d-none d-md-block mb-3">
+                                <div class="testimonial-card">
+                                    <img src="https://randomuser.me/api/portraits/women/2.jpg" class="user-img"
+                                        alt="Customer" loading="lazy">
+                                    <h5>Priya Singh</h5>
+                                    <p class="text-warning mb-2"><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></p>
+                                    <p class="small text-muted">"Safe delivery to Delhi. The kitten was healthy and
+                                        playful."</p>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 d-none d-lg-block mb-3">
+                                <div class="testimonial-card">
+                                    <img src="https://randomuser.me/api/portraits/men/3.jpg" class="user-img"
+                                        alt="Customer" loading="lazy">
+                                    <h5>Amit Kumar</h5>
+                                    <p class="text-warning mb-2"><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                            class="fas fa-star"></i><i class="fas fa-star"></i></p>
+                                    <p class="small text-muted">"Genuine breeds and good prices. Highly recommended!"
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="section-padding reveal-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Frequently Asked Questions</h2>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq1">
+                                    How do you deliver pets safely?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    We use specialized, climate-controlled pet transport vehicles. Our team ensures the
+                                    pet is fed and comfortable throughout the journey to UP, Uttarakhand, or Delhi.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq2">
+                                    Are the pets vaccinated?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes, all our puppies and kittens come with their first vaccination shots and a
+                                    health certificate from a certified vet.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#faq3">
+                                    What is the starting price?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Prices vary by breed and lineage. Please contact us via WhatsApp for the latest
+                                    price list.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="map-container reveal-section">
+        <iframe title="Happy Pet Shop Location"
+            data-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3559.876!2d80.9!3d26.8!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjbCsDQ4JzAwLjAiTiA4MMKwNTQnMDAuMCJF!5e0!3m2!1sen!2sin!4v1600000000000!5m2!1sen!2sin"
+            loading="lazy" width="100%" height="100%" style="border:0;" allowfullscreen></iframe>
+    </section>
+
+<section id="contact" class="section-padding bg-light-custom reveal-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <p>We are just a call or click away</p>
+            </div>
+            
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+                
+                <div class="col">
+                    <div class="contact-box">
+                        <div class="contact-icon"><i class="fas fa-store"></i></div>
+                        <span class="contact-label">Visit Store</span>
+                        <h5 class="contact-info">Happy Pet Shop</h5>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <a href="tel:+918273325110" class="contact-box">
+                        <div class="contact-icon"><i class="fas fa-phone-volume"></i></div>
+                        <span class="contact-label">Call Us Now</span>
+                        <h5 class="contact-info">+91 82733 25110</h5>
+                    </a>
+                </div>
+
+                <div class="col">
+                    <div class="contact-box">
+                        <div class="contact-icon"><i class="fas fa-map-marked-alt"></i></div>
+                        <span class="contact-label">Service Area</span>
+                        <h5 class="contact-info">UP, UK, Delhi</h5>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <a href="mailto:contact@happypet.com" class="contact-box">
+                        <div class="contact-icon"><i class="fas fa-envelope-open-text"></i></div>
+                        <span class="contact-label">Email Support</span>
+                        <h5 class="contact-info">contact@happypet.com</h5>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>© 2023 Happy Pet Shop. All Rights Reserved.</p>
+            <p class="small text-muted">Designed for Pet Lovers</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/918273325110" class="float-btn float-wa" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    <a href="tel:+918273325110" class="float-btn float-call" aria-label="Call">
+        <i class="fas fa-phone-alt"></i>
+    </a>
+
+    <div class="modal fade" id="lightboxModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content bg-transparent border-0">
+                <div class="modal-header border-0"><button type="button" class="btn-close btn-close-white"
+                        data-bs-dismiss="modal" aria-label="Close"></button></div>
+                <div class="modal-body p-0 text-center">
+                    <img src="" class="img-fluid rounded" id="lightboxImg" alt="Full View">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Scroll Animation
+        document.addEventListener("DOMContentLoaded", function () {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        // Lazy load map
+                        if (entry.target.classList.contains('map-container')) {
+                            let iframe = entry.target.querySelector('iframe');
+                            if (iframe.dataset.src) {
+                                iframe.src = iframe.dataset.src;
+                                iframe.removeAttribute('data-src');
+                            }
+                        }
+                    }
+                });
+            }, { threshold: 0.1 });
+            document.querySelectorAll('.reveal-section, .map-container').forEach(el => observer.observe(el));
+        });
+
+        // Lightbox
+        function openLightbox(element) {
+            let src = element.src || element.querySelector('img').src;
+            document.getElementById('lightboxImg').src = src;
+            new bootstrap.Modal(document.getElementById('lightboxModal')).show();
+        }
+
+        // Close Mobile Menu
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                let offcanvas = document.getElementById('offcanvasNavbar');
+                let bsOffcanvas = bootstrap.Offcanvas.getInstance(offcanvas);
+                if (bsOffcanvas) bsOffcanvas.hide();
+            });
+        });
+    </script>
+</body>
+
+</html>
